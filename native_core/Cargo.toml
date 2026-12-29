@@ -1,0 +1,22 @@
+[package]
+name = "resin_core"
+version = "0.1.0"
+edition = "2021"
+description = "Native Rust PyO3 acceleration core for resin_slicer v2 (slicing, BVH, sparse SDF, islands, RLE encoders)"
+license = "AGPL-3.0-or-later"
+
+[lib]
+name = "resin_core"
+crate-type = ["cdylib"]
+
+[dependencies]
+pyo3 = { version = "0.23", features = ["extension-module", "abi3-py312"] }
+numpy = "0.23"
+rayon = "1.10"
+flate2 = "1.0"
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 1
+strip = "symbols"

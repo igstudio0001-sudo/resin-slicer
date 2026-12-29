@@ -1,0 +1,32 @@
+{
+  "id": "custom_rd_16k",
+  "name": "Custom R&D 16K Printer",
+  "vendor": "Custom R&D",
+  "machine_name": "Custom-RD-16K",
+  "res_xy": [
+    15120,
+    6230
+  ],
+  "size_xyz": [
+    211.68,
+    118.37,
+    250.0
+  ],
+  "pixel_pitch_xy": [
+    14.0,
+    19.0
+  ],
+  "mirror_x": false,
+  "mirror_y": false,
+  "invert_mask": false,
+  "uv_pwm_max": 255,
+  "supports_tsmc": true,
+  "supports_per_layer_params": true,
+  "export_format": "png_zip",
+  "sdcp_host": null,
+  "sdcp_mainboard_id": null,
+  "gcode_start": "; Custom R&D 16K Start\nG21\nG90\nG28 Z0\n",
+  "gcode_layer": "; Layer {layer_index} Z={z_mm:.3f}mm EXP={exposure_s:.2f}s PWM={pwm}\n",
+  "gcode_end": "; Custom R&D 16K End\nG1 Z{size_z_mm:.1f} F300\nM18\n",
+  "notes": "Configurable 16K R&D MSLA platform with custom pixel pitch, PWM, TSMC & G-code hooks."
+}

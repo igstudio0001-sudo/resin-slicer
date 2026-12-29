@@ -1,0 +1,32 @@
+{
+  "id": "prusa_sl1s_speed",
+  "name": "Prusa SL1S SPEED",
+  "vendor": "Prusa",
+  "machine_name": "SL1S",
+  "res_xy": [
+    2560,
+    1620
+  ],
+  "size_xyz": [
+    127.0,
+    80.0,
+    150.0
+  ],
+  "pixel_pitch_xy": [
+    49.6,
+    49.4
+  ],
+  "mirror_x": false,
+  "mirror_y": false,
+  "invert_mask": false,
+  "uv_pwm_max": 255,
+  "supports_tsmc": false,
+  "supports_per_layer_params": false,
+  "export_format": "sl1s",
+  "sdcp_host": null,
+  "sdcp_mainboard_id": null,
+  "gcode_start": "",
+  "gcode_layer": "",
+  "gcode_end": "",
+  "notes": "5.96\" monochrome LCD (49.6 um), open .sl1s ZIP format."
+}

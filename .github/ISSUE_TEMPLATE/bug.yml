@@ -1,0 +1,29 @@
+name: Ошибка
+description: Программа падает, зависает или делает не то
+labels: [bug]
+body:
+  - type: textarea
+    id: steps
+    attributes:
+      label: Что делали и что увидели
+      placeholder: Открыл STL, нажал «Авто-поддержки», окно закрылось
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Что ожидали
+  - type: textarea
+    id: error
+    attributes:
+      label: Текст из чёрного окна
+      description: Последние строки. Если программа зависала, приложите ещё logs/зависания.txt. Имена папок и файлов перед отправкой можно вычеркнуть.
+      render: text
+  - type: input
+    id: system
+    attributes:
+      label: Windows, видеокарта, память
+      placeholder: Windows 11, встроенная Intel, 8 ГБ
+  - type: markdown
+    attributes:
+      value: Модель прикладывайте, только если вправе ею делиться. Её увидят все.

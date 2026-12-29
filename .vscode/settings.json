@@ -1,0 +1,3 @@
+{
+  "python.defaultInterpreterPath": "${env:USERPROFILE}/.venvs/slicer/Scripts/python.exe"
+}

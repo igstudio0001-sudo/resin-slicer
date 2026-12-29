@@ -1,0 +1,11 @@
+{
+  "id": "high_temp_clear",
+  "name": "High-Temp Clear",
+  "brand": "Generic",
+  "density_g_ml": 1.2,
+  "cost_per_liter": 85.0,
+  "currency": "USD",
+  "recommended_layer_mm": 0.05,
+  "default_support_profile": "Тяжёлый",
+  "notes": "High HDT translucent engineering resin for molds and thermal fixtures."
+}

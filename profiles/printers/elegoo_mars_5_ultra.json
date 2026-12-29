@@ -1,0 +1,32 @@
+{
+  "id": "elegoo_mars_5_ultra",
+  "name": "Elegoo Mars 5 Ultra",
+  "vendor": "Elegoo",
+  "machine_name": "Mars 5 Ultra",
+  "res_xy": [
+    8520,
+    4320
+  ],
+  "size_xyz": [
+    153.36,
+    77.76,
+    165.0
+  ],
+  "pixel_pitch_xy": [
+    18.0,
+    18.0
+  ],
+  "mirror_x": true,
+  "mirror_y": false,
+  "invert_mask": false,
+  "uv_pwm_max": 255,
+  "supports_tsmc": true,
+  "supports_per_layer_params": true,
+  "export_format": "goo",
+  "sdcp_host": null,
+  "sdcp_mainboard_id": null,
+  "gcode_start": "",
+  "gcode_layer": "",
+  "gcode_end": "",
+  "notes": "7\" 9K monochrome LCD (18x18 um), tilt release, SDCP v3 LAN."
+}

@@ -1,0 +1,11 @@
+{
+  "id": "castable_wax",
+  "name": "Castable Wax",
+  "brand": "Generic",
+  "density_g_ml": 1.08,
+  "cost_per_liter": 120.0,
+  "currency": "USD",
+  "recommended_layer_mm": 0.03,
+  "default_support_profile": "Лёгкий",
+  "notes": "Jewelry & dental burnout resin for fine 30 um details."
+}

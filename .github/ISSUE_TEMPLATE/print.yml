@@ -1,0 +1,26 @@
+name: Результат печати
+description: Напечатали файл из этой программы, удачно или нет
+labels: [print]
+body:
+  - type: markdown
+    attributes:
+      value: Спасибо! Неудачная печать тоже очень полезна.
+  - type: input
+    id: printer
+    attributes:
+      label: Принтер и формат файла
+      placeholder: Anycubic Photon M3 Plus, .pwmb
+    validations:
+      required: true
+  - type: input
+    id: resin
+    attributes:
+      label: Смола и настройки
+      placeholder: Серая стандартная, слой 0,05 мм, выдержка 2,5 с, нижние слои 30 с
+  - type: textarea
+    id: result
+    attributes:
+      label: Что получилось
+      description: Удержалась ли модель, целы ли опоры, совпали ли размеры. Фотографии сюда же.
+    validations:
+      required: true

@@ -1,0 +1,14 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Resin Slicer v2",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/main.py",
+      "cwd": "${workspaceFolder}",
+      "python": "${env:USERPROFILE}/.venvs/slicer/Scripts/python.exe",
+      "console": "integratedTerminal"
+    }
+  ]
+}

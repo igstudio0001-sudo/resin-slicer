@@ -1,0 +1,66 @@
+{
+  "id": "fast_draft_010",
+  "name": "Fast Draft 0.10mm",
+  "layer_height_mm": 0.1,
+  "bottom_layer_count": 4,
+  "bottom_exposure_s": 32.0,
+  "bottom_pwm": 255,
+  "transition_layer_count": 4,
+  "transition_type": "linear",
+  "exposure_s": 3.2,
+  "normal_pwm": 255,
+  "wait_mode": "rest_time",
+  "rest_before_lift_s": 0.3,
+  "rest_after_lift_s": 0.0,
+  "rest_after_retract_s": 1.0,
+  "light_off_delay_s": 0.0,
+  "bottom_light_off_delay_s": 0.0,
+  "bottom_lift_dist_mm": [
+    3.0,
+    4.0
+  ],
+  "bottom_lift_speed_mm_m": [
+    45.0,
+    180.0
+  ],
+  "bottom_retract_dist_mm": [
+    4.0,
+    3.0
+  ],
+  "bottom_retract_speed_mm_m": [
+    180.0,
+    60.0
+  ],
+  "lift_dist_mm": [
+    3.0,
+    4.0
+  ],
+  "lift_speed_mm_m": [
+    80.0,
+    300.0
+  ],
+  "retract_dist_mm": [
+    4.0,
+    3.0
+  ],
+  "retract_speed_mm_m": [
+    300.0,
+    90.0
+  ],
+  "aa_enabled": true,
+  "aa_level": 4,
+  "grey_level": 127,
+  "image_blur_enabled": false,
+  "image_blur_px": 2,
+  "xy_tolerance_a_mm": 0.0,
+  "xy_tolerance_b_mm": 0.0,
+  "bottom_tolerance_a_mm": 0.0,
+  "bottom_tolerance_b_mm": 0.0,
+  "shrinkage_pct": [
+    100.0,
+    100.0,
+    100.0
+  ],
+  "multi_param_enabled": false,
+  "height_ranges": []
+}

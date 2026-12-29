@@ -1,0 +1,11 @@
+{
+  "id": "tough_engineering",
+  "name": "Tough/Engineering",
+  "brand": "Generic",
+  "density_g_ml": 1.18,
+  "cost_per_liter": 58.0,
+  "currency": "USD",
+  "recommended_layer_mm": 0.05,
+  "default_support_profile": "Тяжёлый",
+  "notes": "High-viscosity structural resin; benefits from longer rest-after-retract."
+}

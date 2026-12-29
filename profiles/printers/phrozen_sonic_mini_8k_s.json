@@ -1,0 +1,32 @@
+{
+  "id": "phrozen_sonic_mini_8k_s",
+  "name": "Phrozen Sonic Mini 8K S",
+  "vendor": "Phrozen",
+  "machine_name": "Sonic Mini 8K S",
+  "res_xy": [
+    7500,
+    3240
+  ],
+  "size_xyz": [
+    165.0,
+    71.28,
+    180.0
+  ],
+  "pixel_pitch_xy": [
+    22.0,
+    22.0
+  ],
+  "mirror_x": false,
+  "mirror_y": false,
+  "invert_mask": false,
+  "uv_pwm_max": 255,
+  "supports_tsmc": true,
+  "supports_per_layer_params": true,
+  "export_format": "goo",
+  "sdcp_host": null,
+  "sdcp_mainboard_id": null,
+  "gcode_start": "",
+  "gcode_layer": "",
+  "gcode_end": "",
+  "notes": "7.1\" 8K monochrome LCD (22 um)."
+}

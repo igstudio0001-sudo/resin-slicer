@@ -1,0 +1,32 @@
+{
+  "id": "anycubic_photon_m3_plus",
+  "name": "Anycubic Photon M3 Plus",
+  "vendor": "Anycubic",
+  "machine_name": "Photon Mono X 6K / M3 Plus",
+  "res_xy": [
+    5760,
+    3600
+  ],
+  "size_xyz": [
+    198.15,
+    123.84,
+    245.0
+  ],
+  "pixel_pitch_xy": [
+    34.4,
+    34.4
+  ],
+  "mirror_x": false,
+  "mirror_y": false,
+  "invert_mask": false,
+  "uv_pwm_max": 255,
+  "supports_tsmc": true,
+  "supports_per_layer_params": true,
+  "export_format": "pwmb",
+  "sdcp_host": null,
+  "sdcp_mainboard_id": null,
+  "gcode_start": "",
+  "gcode_layer": "",
+  "gcode_end": "",
+  "notes": "9.25\" 6K monochrome LCD (34.4 um)."
+}

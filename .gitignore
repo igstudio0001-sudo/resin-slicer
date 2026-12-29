@@ -1,0 +1,21 @@
+# Backups and what the program writes for itself
+backups/
+logs/
+profiles/window.json
+profiles/autosave/
+
+# Рабочие заметки автора
+docs/решения_без_вопросов.md
+docs/support_tools_spec.md
+
+# Python caches & packaging
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+*.egg-info/
+.mypy_cache/
+.ruff_cache/
+
+# Native Rust build artifacts
+native_core/target/

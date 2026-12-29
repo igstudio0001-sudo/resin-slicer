@@ -1,0 +1,32 @@
+{
+  "id": "elegoo_saturn_4_ultra",
+  "name": "Elegoo Saturn 4 Ultra",
+  "vendor": "Elegoo",
+  "machine_name": "Saturn 4 Ultra",
+  "res_xy": [
+    11520,
+    5120
+  ],
+  "size_xyz": [
+    218.88,
+    122.88,
+    220.0
+  ],
+  "pixel_pitch_xy": [
+    19.0,
+    24.0
+  ],
+  "mirror_x": true,
+  "mirror_y": false,
+  "invert_mask": false,
+  "uv_pwm_max": 255,
+  "supports_tsmc": true,
+  "supports_per_layer_params": true,
+  "export_format": "goo",
+  "sdcp_host": null,
+  "sdcp_mainboard_id": null,
+  "gcode_start": "",
+  "gcode_layer": "",
+  "gcode_end": "",
+  "notes": "10\" 12K monochrome LCD (19x24 um), tilt release, SDCP v3 LAN."
+}
